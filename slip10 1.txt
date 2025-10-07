@@ -1,0 +1,16 @@
+Slip no-10
+Q1) Write a program to find the cube of given number using functional interface.
+@FunctionalInterface
+interface CubeCalculator {
+int calculateCube(int number);
+}
+public class CubeUsingFunctionalInterface {
+public static void main(String[] args) {
+CubeCalculator cubeCalculator = (number) -> number * number *
+number;
+nt number = 3; 
+different numbers
+int cube = cubeCalculator.calculateCube(number);
+System.out.printf("The cube of %d is: %d%n", number, cube);
+}
+}
